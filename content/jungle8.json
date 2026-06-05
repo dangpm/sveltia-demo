@@ -1,0 +1,46 @@
+{
+  "hero": {
+    "video_label_a": "Step into the",
+    "video_label_b": "jungle",
+    "tag": "Saigon after dark",
+    "title": "Small plates, big nights — from $8.88",
+    "text": "Bold flavours, neon nights & DJ Fri–Sat at Elliot Stables, Auckland CBD. Where the night starts."
+  },
+  "hours": {
+    "primary": "Tue–Fri 5pm–Late",
+    "secondary": "Sat 12pm–Late · Sun 12pm–8pm · Mon closed"
+  },
+  "about": {
+    "title": "About Jungle 8",
+    "p1": "Push open the dark door and you're somewhere else — a Saigon night market grown wild with neon, a glowing tiger over the bar, the DJ warming up. Not a restaurant. A pre-club.",
+    "p2": "Vietnamese small plates, made to share — order three or four each. That's how the jungle eats."
+  },
+  "menu": [
+    { "name": "Papaya Salad w/ Beef", "veg": false, "desc": "Cold · sharp, fresh, punchy.", "price": "$8.88" },
+    { "name": "Poppin' Prawns", "veg": false, "desc": "From the Fryer · crowd favourite.", "price": "$12.88" },
+    { "name": "Prawn & Pork Dumplings", "veg": false, "desc": "From the Steamer.", "price": "$9.88" },
+    { "name": "Tamarind Pork Belly Bao", "veg": false, "desc": "Bao Buns · sticky & soft.", "price": "$9.88" },
+    { "name": "Jungle Style Crispy Pork", "veg": false, "desc": "From the Grill.", "price": "$13.88" },
+    { "name": "Crispy Eggplant", "veg": true, "desc": "\"Totally next level.\"", "price": "$8.88" }
+  ],
+  "dj": {
+    "kicker": "Friday & Saturday · pre-club energy",
+    "title": "DJ in the jungle",
+    "text": "\"Do your pres here and you'll be sweet for the clubs.\" Bass, neon and cocktails to start the night right."
+  },
+  "location": {
+    "address": "39 Elliot Street, Elliot Stables, Auckland CBD, Auckland 1010",
+    "hours": "Mon closed · Tue–Fri 5pm–Late · Sat 12pm–Late · Sun 12pm–8pm",
+    "email": "hello@jungle8.co.nz",
+    "parking": "$5 off at Atrium Carpark (max 2h, min spend $88)"
+  },
+  "journal": [
+    { "category": "Group Nights", "title": "Where to celebrate your 21st in Auckland CBD", "excerpt": "The CBD spots that do big group nights right." },
+    { "category": "What's On", "title": "The best bottomless brunch in the CBD", "excerpt": "Saturdays, 120 minutes, cocktails & mimosas." },
+    { "category": "Cocktails", "title": "Meet the cocktails: Welcome to the Jungle", "excerpt": "The signature pours behind the neon bar." }
+  ],
+  "footer": {
+    "about": "Saigon after dark in Auckland CBD. Small plates, big nights — your night starts here.",
+    "hotline": "(09) 886 7047"
+  }
+}
