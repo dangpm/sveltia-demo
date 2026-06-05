@@ -3,6 +3,7 @@
   "hero_eyebrow": "Rang thủ công từ 2019",
   "hero_title": "Cà phê rang mộc, pha ngon tại nhà",
   "hero_subtitle": "Những mẻ rang nhỏ, hạt chọn tay từ Cầu Đất và Đắk Lắk. Giao trong 24 giờ sau khi rang để bạn giữ trọn hương.",
+  "hero_image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1000&q=80",
   "hero_cta_label": "Đặt thử gói 200g",
   "hero_cta_url": "#dat-hang",
   "hero_note": "Miễn phí giao nội thành cho đơn từ 2 gói",
@@ -23,5 +24,8 @@
       "desc": "Đặt hôm nay, nhận ngay hôm sau. Hương thơm chưa kịp bay."
     }
   ],
+  "video_title": "Xem cách chúng tôi rang",
+  "video_url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+  "video_caption": "Mỗi mẻ rang là một lần canh lửa thủ công (video demo — thay bằng clip của bạn trong CMS).",
   "footer_note": "Hạt & Lửa · Cà phê rang mộc · demo nội dung sửa bằng Sveltia CMS"
 }
